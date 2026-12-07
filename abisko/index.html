@@ -69,6 +69,10 @@
     text-decoration:none;font-weight:600;font-size:.95rem;
     padding:.72rem 1.3rem;border-radius:8px}
   .btn:hover{opacity:.9}
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:0 0 1.4rem}
+  .contact .btn{display:block;text-align:center}
+  .contact small{display:block;margin-top:.45rem;color:var(--muted);font-size:.76rem;
+    text-align:center;overflow-wrap:anywhere}
   footer{margin-top:3rem;padding-top:1.1rem;border-top:1px solid var(--line);
     color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:1rem}
   .me{margin:0 0 2rem;display:flex;align-items:center;gap:1rem}
@@ -133,11 +137,17 @@
   </p>
 
   <h2>Contact</h2>
-  <p class="cta">
-    <a class="btn" href="mailto:kivanova@bgc-jena.mpg.de?subject=AGU26%20poster%3A%20Stordalen%20mobile%20chambers">Email me</a>
-  </p>
+  <div class="contact">
+    <div>
+      <a class="btn" href="mailto:kivanova@bgc-jena.mpg.de?subject=AGU26%20poster%3A%20Stordalen%20mobile%20chambers">Email me</a>
+      <small>kivanova@bgc-jena.mpg.de</small>
+    </div>
+    <div>
+      <a class="btn" href="https://www.linkedin.com/in/kvivanova/">LinkedIn</a>
+      <small>linkedin.com/in/kvivanova</small>
+    </div>
+  </div>
   <ul class="rows">
-    <li><span class="lab">Email</span><a href="mailto:kivanova@bgc-jena.mpg.de">kivanova@bgc-jena.mpg.de</a></li>
     <li><span class="lab">My other AGU26 poster</span><a href="../">Sensitivity of Arctic-boreal carbon budget assessments to model selection</a></li>
   </ul>
 
